@@ -8,7 +8,7 @@ name:
   pt:
   ja: ラワンシスター・ハート
   ja_romaji: Rawan Shisutā Hāto
-  ko:
+  ko: 라완시스터 하트
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect_types:
@@ -37,7 +38,8 @@ effect:
   pt:
   ja: |-
     お互いのバトルフェイズの間、相手フィールドの表側表示モンスターの攻撃力・守備力は、［自分フィールドの表側表示の装備魔法カードの数］×５００ダウンする。
-  ko:
+  ko: |-
+    서로의 배틀 페이즈 동안, 상대 필드의 앞면 표시 몬스터의 공격력 / 수비력은, [자신 필드의 앞면 표시인 장착 마법 카드의 수] × 500 내린다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -54,6 +56,11 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP015
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP26-KR015
     set_name: Headliner of Reigning
     rarities:
     - Common

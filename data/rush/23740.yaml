@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>正<rt>せい</rt></ruby><ruby>義<rt>ぎ</rt></ruby>の<ruby>忍<rt>にん</rt></ruby><ruby>者<rt>じゃ</rt></ruby>ヱビス
   ja_romaji: Seigi no Ninja Webisu
-  ko:
+  ko: 정의의 첩자 에비스
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     自分の墓地に「お助け道具」がある場合に発動できる。
-  ko:
+  ko: |-
+    자신 묘지에 "도우미 아이템"이 있을 경우에 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     自分の墓地の「噂の忍者ゴエゴエ」または「町のアイドルおみつ」１体を選んで手札に加える。このターン、自分はモンスター（風属性／戦士族）でしか攻撃できない。
-  ko:
+  ko: |-
+    자신 묘지의 "소문의 첩자 고에고에" 또는 "마을의 아이돌 오미츠" 1장을 고르고 패에 넣는다. 이 턴에, 자신은 몬스터(바람 속성 / 전사족)로밖에 공격할 수 없다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -52,6 +54,12 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP028
+    set_name: Headliner of Reigning
+    rarities:
+    - Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/KP26-KR028
     set_name: Headliner of Reigning
     rarities:
     - Rare

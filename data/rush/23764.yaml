@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>健<rt>けん</rt></ruby><ruby>康<rt>こう</rt></ruby><ruby>賢<rt>けん</rt></ruby><ruby>明<rt>めい</rt></ruby><ruby>早<rt>はや</rt></ruby><ruby>押<rt>お</rt></ruby>しバトル！
   ja_romaji: Kenkōkenmei Hayaoshi Batoru!
-  ko:
+  ko: 건강현명 빨리누르기 배틀!
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     自分の手札・フィールドのモンスター（レベル７以上／炎族／守備力１３００）１体を素材として墓地へ送り、モンスター（レベル７／炎族）をリチュアル召喚する。この効果で「ヘルシィ・カフェリン」以外の自分フィールドのモンスターは素材にできない。
-  ko:
+  ko: |-
+    자신의 패 / 필드의 몬스터(레벨 7 이상 / 화염족 / 수비력 1300) 1장을 소재로서 묘지로 보내고, 몬스터(레벨 7 / 화염족)를 리추얼 소환한다. 이 효과로 "헬시 카페린" 이외의 자신 필드의 몬스터는 소재로 할 수 없다.
   zh-TW:
   zh-CN:
 card_type: Spell
@@ -57,6 +59,11 @@ sets:
     set_name: Special Victory Pack 2026 Vol.3
     rarities:
     - Ultra Parallel Rare
+  ko:
+  - set_number: RD/KP26-KR052
+    set_name: Headliner of Reigning
+    rarities:
+    - Rare
 is_translation_unofficial:
   name:
     en: true

@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>忍<rt>にん</rt></ruby><ruby>法<rt>ぽう</rt></ruby> <ruby>無<rt>む</rt></ruby><ruby>敵<rt>てき</rt></ruby><ruby>変<rt>へん</rt></ruby><ruby>化<rt>げ</rt></ruby>の<ruby>術<rt>じゅつ</rt></ruby>
   ja_romaji: Ninpō Muteki Henge no Jutsu
-  ko:
+  ko: 인법 무적변신의 술
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,12 +22,13 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
   en: |-
-    Ritual Summon a Level 8 monster with 2500 ATK/1500 DEF by sending face-up WIND Attribute Warrior Type monsters from your field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material). This turn, the monster Special Summoned by this effect cannot be destroyed by battle or card effects.
+    Ritual Summon a Level 8 monster with 2500 ATK/1500 DEF by sending face-up WIND Attribute Warrior Type monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material). This turn, the monster Special Summoned by this effect cannot be destroyed by battle or card effects.
   de:
   es:
   fr:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     レベルの合計が８以上になるように、自分フィールドの表側表示モンスター（風属性／戦士族）を素材として墓地へ送り、モンスター（レベル８／攻撃力２５００／守備力１５００）をリチュアル召喚する（余分にモンスターを素材にできない）。このターン、この効果で特殊召喚したモンスターは戦闘と効果では破壊されない。
-  ko:
+  ko: |-
+    레벨의 합계가 8 이상이 되도록, 자신 필드의 앞면 표시 몬스터(바람 속성 / 전사족)를 소재로서 묘지로 보내고, 몬스터(레벨 8 / 공격력 2500 / 수비력 1500)를 리추얼 소환한다(여분의 몬스터를 소재로 할 수 없다). 이 턴에, 이 효과로 특수 소환한 몬스터는 전투와 효과로는 파괴되지 않는다.
   zh-TW:
   zh-CN:
 card_type: Spell
@@ -48,6 +50,12 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP056
+    set_name: Headliner of Reigning
+    rarities:
+    - Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/KP26-KR056
     set_name: Headliner of Reigning
     rarities:
     - Rare

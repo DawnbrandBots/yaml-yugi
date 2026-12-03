@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>救<rt>きゅう</rt></ruby><ruby>惺<rt>せい</rt></ruby><ruby>覚<rt>かく</rt></ruby><ruby>醒<rt>せい</rt></ruby>
   ja_romaji: Kyūsei Kakusei
-  ko:
+  ko: 구성각성
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ summoning_condition:
   pt:
   ja: |-
     墓地にあるこのカードのカード名は「フュージョン」になる。
-  ko:
+  ko: |-
+    묘지에 있는 이 카드의 카드명은 "퓨전"이 된다.
   zh-TW:
   zh-CN:
 requirement:
@@ -35,7 +36,8 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
@@ -48,7 +50,8 @@ effect:
   pt:
   ja: |-
     自分フィールドのこのカードを持ち主のデッキの上に戻す。
-  ko:
+  ko: |-
+    자신 필드의 이 카드를 주인의 덱 위로 되돌린다.
   zh-TW:
   zh-CN:
 card_type: Spell
@@ -68,6 +71,11 @@ sets:
     set_name: Battle Bonus Pack 2026 Vol.3
     rarities:
     - Super Parallel Rare
+  ko:
+  - set_number: RD/KP26-KR047
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
 is_translation_unofficial:
   name:
     en: true

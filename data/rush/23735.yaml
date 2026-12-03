@@ -8,7 +8,7 @@ name:
   pt:
   ja: ヘルシィ・オリビア
   ja_romaji: Herushyi Oribia
-  ko:
+  ko: 헬시 올리비아
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ summoning_condition:
   pt:
   ja: |-
     このカードはモンスター（炎族）１体をリリースして攻撃表示でアドバンス召喚できる。その場合、このカードの元々の攻撃力は１５００になる。
-  ko:
+  ko: |-
+    이 카드는 몬스터(화염족) 1장을 릴리스하고 공격 표시로 어드밴스 소환할 수 있다. 그 경우, 이 카드의 원래 공격력은 1500 이 된다.
   zh-TW:
   zh-CN:
 requirement:
@@ -35,7 +36,8 @@ requirement:
   pt:
   ja: |-
     このカードを召喚・特殊召喚した自分メインフェイズに発動できる。
-  ko:
+  ko: |-
+    이 카드를 일반 소환 / 특수 소환한 자신 메인 페이즈에 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
@@ -48,7 +50,8 @@ effect:
   pt:
   ja: |-
     自分の墓地の「健康ズハイ！」１枚を選んで手札に加える。この効果の発動後、ターン終了時まで自分はモンスター（炎族以外）の効果を発動できない。
-  ko:
+  ko: |-
+    자신 묘지의 "건강즈하이!" 1장을 고르고 패에 넣는다. 이 효과의 발동 후, 턴 종료시까지 자신은 몬스터(화염족 이외)의 효과를 발동할 수 없다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -72,6 +75,11 @@ sets:
     set_name: Battle Bonus Pack 2026 Vol.3
     rarities:
     - Super Parallel Rare
+  ko:
+  - set_number: RD/KP26-KR023
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
 is_translation_unofficial:
   name:
     en: true

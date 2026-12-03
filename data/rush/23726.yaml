@@ -8,7 +8,7 @@ name:
   pt:
   ja: ラワンマッチョ・デックス
   ja_romaji: Rawan Matcho Dekkusu
-  ko:
+  ko: 라완마초 덱스
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     デッキの一番上のカードを墓地へ送って発動できる。
-  ko:
+  ko: |-
+    덱 맨 위의 카드를 묘지로 보내고 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     自分フィールドの表側表示モンスター（風属性／植物族）１体を選び、このカードを以下の効果を持つ装備魔法カード扱いで装備する。●装備モンスターの攻撃力は８００アップする。自分の墓地に「ラワン冒険隊」がいる場合、さらに８００アップする。
-  ko:
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(바람 속성 / 식물족) 1장을 고르고, 이 카드를 이하의 효과를 가지는 장착 마법 카드로 취급하여 장착한다. ●장착 몬스터의 공격력은 800 올린다. 자신 묘지에 "라완 모험대"가 있을 경우, 추가로 800 올린다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -59,6 +61,11 @@ sets:
     set_name: Battle Bonus Pack 2026 Vol.3
     rarities:
     - Super Parallel Rare
+  ko:
+  - set_number: RD/KP26-KR014
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
 is_translation_unofficial:
   name:
     en: true

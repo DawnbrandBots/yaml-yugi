@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>Ｕ<rt>ユー</rt></ruby><ruby>Ｍ<rt>エム</rt></ruby><ruby>Ｐ<rt>ピー</rt></ruby>スカイフォルビア
   ja_romaji: Yū Emu Pī Sukaiforubia
-  ko:
+  ko: UMP 스카이폴비아
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     このカードを召喚・特殊召喚した自分メインフェイズに、デッキの一番上のカードを墓地へ送って発動できる。
-  ko:
+  ko: |-
+    이 카드를 일반 소환 / 특수 소환한 자신 메인 페이즈에, 덱 맨 위의 카드를 묘지로 보내고 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     このターン、このカードは直接攻撃できる。さらに、このカードに装備可能な自分の墓地のユニオンモンスター（風属性／植物族）１体を選んでその効果による装備魔法カード扱いで装備できる。
-  ko:
+  ko: |-
+    이 턴에, 이 카드는 직접 공격할 수 있다. 추가로, 이 카드에 장착 가능한 자신 묘지의 유니온 몬스터(바람 속성 / 식물족) 1장을 고르고 그 효과에 의한 장착 마법 카드로 취급하여 장착할 수 있다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -52,6 +54,11 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP017
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP26-KR017
     set_name: Headliner of Reigning
     rarities:
     - Common

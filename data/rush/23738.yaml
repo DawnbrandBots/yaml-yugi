@@ -8,7 +8,7 @@ name:
   pt:
   ja: からくり<ruby>忍<rt>にん</rt></ruby><ruby>者<rt>じゃ</rt></ruby><ruby>ＳＡＳＵＫＥ<rt>サスケ</rt></ruby>
   ja_romaji: Karakuri Ninja Sasuke
-  ko:
+  ko: 자동기계 첩자 SASUKE
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     自分の墓地に「お助け道具」がある場合に発動できる。
-  ko:
+  ko: |-
+    자신 묘지에 "도우미 아이템"이 있을 경우에 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     自分の墓地の「強力マシン・からくりウォーカー」１体を選び、自分フィールドに表側守備表示で特殊召喚する。このターン、自分はモンスター（風属性／戦士族）でしか攻撃できない。
-  ko:
+  ko: |-
+    자신 묘지의 "강력 머신 자동기계 워커" 1장을 고르고, 자신 필드에 앞면 수비 표시로 특수 소환한다. 이 턴에, 자신은 몬스터(바람 속성 / 전사족)로밖에 공격할 수 없다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -52,6 +54,11 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP026
+    set_name: Headliner of Reigning
+    rarities:
+    - Rare
+  ko:
+  - set_number: RD/KP26-KR026
     set_name: Headliner of Reigning
     rarities:
     - Rare

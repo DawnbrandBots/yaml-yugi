@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>大<rt>だい</rt></ruby><ruby>邪<rt>じゃ</rt></ruby><ruby>神<rt>しん</rt></ruby>の<ruby>儀<rt>ぎ</rt></ruby><ruby>式<rt>しき</rt></ruby>
   ja_romaji:
-  ko:
+  ko: 대사신의 의식
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,12 +22,13 @@ requirement:
   pt:
   ja: |-
     自分が「大邪神の儀式」を発動していないターンに発動できる。
-  ko:
+  ko: |-
+    자신이 "대사신의 의식"을 발동하고 있지 않은 턴에 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
   en: |-
-    Ritual Summon "Reshef the Dark Being" by sending monsters from your hand or field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).
+    Ritual Summon "Reshef the Dark Being" by sending monsters whose total Levels equal 8 or more from your hand or field to the Graveyard as material (cannot use additional monsters as material).
   de:
   es:
   fr:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     レベルの合計が８以上になるように、自分の手札・フィールドのモンスターを素材として墓地へ送り、「大邪神 レシェフ」をリチュアル召喚する（余分にモンスターを素材にできない）。
-  ko:
+  ko: |-
+    레벨의 합계가 8 이상이 되도록, 자신의 패 / 필드의 몬스터를 소재로서 묘지로 보내고, "대사신 레세프"를 리추얼 소환한다(여분의 몬스터를 소재로 할 수 없다).
   zh-TW:
   zh-CN:
 card_type: Spell
@@ -46,6 +48,12 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP060
+    set_name: Headliner of Reigning
+    rarities:
+    - Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/KP26-KR060
     set_name: Headliner of Reigning
     rarities:
     - Rare

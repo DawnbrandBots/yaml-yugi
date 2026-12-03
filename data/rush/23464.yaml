@@ -8,7 +8,7 @@ name:
   pt:
   ja: コイツ
   ja_romaji:
-  ko:
+  ko: 코이츠
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     ユニオンモンスターカードを装備していない自分フィールドの表側表示の「アイツ」１体を選び、このカードを以下の効果を持つ装備魔法カード扱いで装備する。●装備モンスターの攻撃力は３０００アップし、その攻撃は貫通する。
-  ko:
+  ko: |-
+    유니온 몬스터 카드를 장착하고 있지 않은 자신 필드의 앞면 표시인 "아이츠" 1장을 고르고, 이 카드를 이하의 효과를 가지는 장착 마법 카드로 취급하여 장착한다. ●장착 몬스터의 공격력은 3000 올리고, 그 공격은 관통한다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -50,6 +52,11 @@ images:
 sets:
   ja:
   - set_number: RD/AP03-JP043
+    set_name: 'Advance Pack: Union Base'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/AP03-KR043
     set_name: 'Advance Pack: Union Base'
     rarities:
     - Common

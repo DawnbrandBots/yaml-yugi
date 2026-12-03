@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>Ｎ<rt>ネオスペーシアン</rt></ruby>・グラン・モール
   ja_romaji:
-  ko:
+  ko: 네오 스페이시언 그랜드 몰
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     このカードが攻撃表示の場合に発動できる。
-  ko:
+  ko: |-
+    이 카드가 공격 표시일 경우에 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     このカードの攻撃力より高い攻撃力を持つ、相手フィールドの表側表示モンスター１体を選び、自分は［その攻撃力の差］だけダメージを受ける。その後、このカードと選んだモンスターを持ち主の手札に戻す。このメインフェイズを終了する。
-  ko:
+  ko: |-
+    이 카드의 공격력보다 높은 공격력을 가지는, 상대 필드의 앞면 표시 몬스터 1장을 고르고, 자신은 [그 공격력의 차]만큼 데미지를 받는다. 그 후, 이 카드와 고른 몬스터를 주인의 패로 되돌린다. 이 메인 페이즈를 종료한다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -52,6 +54,12 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP067
+    set_name: Headliner of Reigning
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/KP26-KR067
     set_name: Headliner of Reigning
     rarities:
     - Super Rare

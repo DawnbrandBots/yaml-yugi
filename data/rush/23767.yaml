@@ -8,7 +8,7 @@ name:
   pt:
   ja: ひとやすみ
   ja_romaji: Hitoyasumi
-  ko:
+  ko: 한숨 돌리기
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ summoning_condition:
   pt:
   ja: |-
     墓地にあるこのカードのカード名は「お助け道具」になる。
-  ko:
+  ko: |-
+    묘지에 있는 이 카드의 카드명은 "도우미 아이템"이 된다.
   zh-TW:
   zh-CN:
 requirement:
@@ -35,7 +36,8 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
@@ -48,7 +50,8 @@ effect:
   pt:
   ja: |-
     自分のデッキの上からカード３枚を墓地へ送る。その後、自分の墓地の「忍法 無敵変化の術」または「忍法 特殊変化の術」１枚を選んで手札に加える事ができる。このターン、自分はモンスター（風属性／戦士族）でしか攻撃できない。
-  ko:
+  ko: |-
+    자신의 덱 위에서 카드 3장을 묘지로 보낸다. 그 후, 자신 묘지의 "인법 무적변신의 술" 또는 "인법 특수변신의 술" 1장을 고르고 패에 넣을 수 있다. 이 턴에, 자신은 몬스터(바람 속성 / 전사족)로밖에 공격할 수 없다.
   zh-TW:
   zh-CN:
 card_type: Spell
@@ -61,6 +64,11 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP055
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP26-KR055
     set_name: Headliner of Reigning
     rarities:
     - Common

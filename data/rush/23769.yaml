@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>忍<rt>にん</rt></ruby><ruby>法<rt>ぽう</rt></ruby> <ruby>特<rt>とく</rt></ruby><ruby>殊<rt>しゅ</rt></ruby><ruby>変<rt>へん</rt></ruby><ruby>化<rt>げ</rt></ruby>の<ruby>術<rt>じゅつ</rt></ruby>
   ja_romaji: Ninpō Tokushu Henge no Jutsu
-  ko:
+  ko: 인법 특수변신의 술
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,12 +22,13 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
   en: |-
-    Ritual Summon a WIND Attribute Warrior Type monster by sending face-up WIND Attribute Warrior Type monsters from your field to the Graveyard as material whose total Levels equal or exceed the Level of the monster you Ritual Summon (you cannot use more monsters than necessary as material).
+    Ritual Summon a WIND Attribute Warrior Type monster by sending face-up WIND Attribute Warrior Type monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your field to the Graveyard as material (cannot use additional monsters as material).
   de:
   es:
   fr:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     レベルの合計がリチュアル召喚するモンスターのレベル以上になるように、自分フィールドの表側表示モンスター（風属性／戦士族）を素材として墓地へ送り、モンスター（風属性／戦士族）をリチュアル召喚する（余分にモンスターを素材にできない）。
-  ko:
+  ko: |-
+    레벨의 합계가 리추얼 소환할 몬스터의 레벨 이상이 되도록, 자신 필드의 앞면 표시 몬스터(바람 속성 / 전사족)를 소재로서 묘지로 보내고, 몬스터(바람 속성 / 전사족)를 리추얼 소환한다(여분의 몬스터를 소재로 할 수 없다).
   zh-TW:
   zh-CN:
 card_type: Spell
@@ -48,6 +50,11 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP057
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP26-KR057
     set_name: Headliner of Reigning
     rarities:
     - Common

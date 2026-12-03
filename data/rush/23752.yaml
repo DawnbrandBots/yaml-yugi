@@ -8,7 +8,7 @@ name:
   pt:
   ja: ソイツとドイツ
   ja_romaji: Soitsu to Doitsu
-  ko:
+  ko: 소이츠와 도이츠
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ summoning_condition:
   pt:
   ja: |-
     このカードはユニオンフュージョンできる。
-  ko:
+  ko: |-
+    이 카드는 유니온 퓨전할 수 있다.
   zh-TW:
   zh-CN:
 requirement:
@@ -35,7 +36,8 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
@@ -48,7 +50,8 @@ effect:
   pt:
   ja: |-
     自分の手札・フィールドのカード１枚を選んで墓地へ送る。その後、自分の墓地の「アイツ」「コイツ」「ソイツ」「ドイツ」を合計２体まで選んで自分フィールドに表側表示で特殊召喚できる。
-  ko:
+  ko: |-
+    자신의 패 / 필드의 카드 1장을 고르고 묘지로 보낸다. 그 후, 자신 묘지의 "아이츠" "코이츠" "소이츠" "도이츠"를 합계 2장까지 고르고 자신 필드에 앞면 표시로 특수 소환할 수 있다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -67,7 +70,8 @@ materials:
   pt:
   ja: |-
     「ソイツ」＋「ドイツ」
-  ko:
+  ko: |-
+    "소이츠" ＋ "도이츠"
   zh-TW:
   zh-CN:
 images:
@@ -76,6 +80,11 @@ images:
 sets:
   ja:
   - set_number: RD/KP26-JP040
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP26-KR040
     set_name: Headliner of Reigning
     rarities:
     - Common
