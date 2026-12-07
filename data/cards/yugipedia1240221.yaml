@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 水晶云龙
 text:
   en: |-
     If you control no monsters, or all monsters you control mention "Endless Darkness": You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can add 1 monster that mentions "Endless Darkness" from your Deck to your hand, except a Level 6 monster, or if you have a banished "Blue-Eyes" monster, you can add 2 such monsters with different Attributes from each other instead. You can only use each effect of "Krystal Cloud Dragon" once per turn.
@@ -24,7 +24,8 @@ text:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    此卡名的①②效果1回合仅可各使用1次。①：自己场上的怪兽，不存在的情况下或均为记载有“无尽之暗”卡名的怪兽的情况下可以发动。从手牌将此卡特殊召唤。②：此卡召唤・特殊召唤的情况下可以发动。从牌组将除等级6怪兽以外的、1只记载有“无尽之暗”卡名的怪兽加入手牌。有自己的“青眼”怪兽被除外的情况下，可将以此效果加入手牌的数量改成2只（相同属性最多1只）。
 card_type: Monster
 monster_type_line: Dragon / Effect
 attribute: LIGHT
@@ -42,6 +43,10 @@ sets:
     set_name: Pride and Soul
     rarities:
     - Rare
+  zh-CN:
+  - set_number: PASO-SC002
+    set_name: Pride and Soul
+    rarities:
 limit_regulation:
   tcg: Not yet released
   ocg: Not yet released
