@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 白角爆裂龙
 text:
   en: |-
     Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) while the total ATK of your banished monsters is 4000 or higher, or while you have 5 or more face-down banished cards. You can only Special Summon "White-Horned Buster Dragon" once per turn this way. When your opponent activates a monster effect, or Spell Card or effect, on the field (Quick Effect): You can banish 1 card of the same type (Monster or Spell) from your GY; negate the activation, then this card gains 600 ATK. You can only use this effect of "White-Horned Buster Dragon" once per turn.
@@ -24,7 +24,8 @@ text:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    此卡不可通常召唤。“白角爆裂龙”1回合1次，仅可在自己除外状态的怪兽的攻击力合计为4000以上的情况下，或自己除外状态（里侧）的卡为5张以上的情况下特殊召唤。此卡名的效果1回合仅可使用1次。①：对手在场上发动魔法・怪兽的效果时，从自己墓地将1张与该效果相同种类（怪兽・魔法）的卡除外可以发动。将该发动无效。然后，此卡的攻击力上升600。
 card_type: Monster
 monster_type_line: Dragon / Effect
 attribute: DARK
@@ -42,6 +43,10 @@ sets:
     - Ultimate Rare
     - Secret Rare
     - Prismatic Secret Rare
+  zh-CN:
+  - set_number: PASO-SC022
+    set_name: Pride and Soul
+    rarities:
 limit_regulation:
   tcg: Not yet released
   ocg: Not yet released
