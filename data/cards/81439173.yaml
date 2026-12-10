@@ -49,6 +49,8 @@ images:
   image: FoolishBurial-STSP-JP-UR.png
 - index: '2.1'
   image: FoolishBurial-RA05-EN-UR-1E.png
+- index: 3
+  image: FoolishBurial-PASO-JP-OP.png
 sets:
   en:
   - set_number: SDRL-EN020
@@ -830,6 +832,12 @@ sets:
     rarities:
     - Ultra Rare
     - Prismatic Secret Rare
+  - set_number: PASO-JPS13
+    set_name: Pride and Soul +1 Expansion Pack
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
   ko:
   - set_number: SD13-KR019
     set_name: 'Structure Deck: Revival of the Great Dragon'
@@ -935,6 +943,12 @@ sets:
     set_name: Classic Times Deck
     rarities:
     - Common
+  - set_number: PASO-SCS13
+    set_name: Pride and Soul +1 Expansion Pack
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
 limit_regulation:
   tcg: Limited
   ocg: Limited

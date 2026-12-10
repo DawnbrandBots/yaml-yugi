@@ -9,7 +9,7 @@ name:
   pt: Catarata Zenet
   ja: <ruby>光器の瀑布<rt>セネト・カタラクト</rt></ruby>
   ja_romaji: Seneto Katarakuto
-  ko:
+  ko: 세네트 캐터랙트
   ko_rr:
   zh-TW:
   zh-CN: 塞尼特・光器之瀑布
@@ -28,7 +28,8 @@ text:
     Selecione um número de Zonas de Monstros Principais do seu oponente igual ao número de Monstros Normais e Monstros de Ritual "Zenet" que você controla; neste turno, o primeiro efeito de monstro ativado em cada uma dessas zonas é negado. Se a soma do ATK de todos os Cards de Monstro Normal que você controla for maior que 3000: você pode banir este card do seu Cemitério e, depois, escolha 1 monstro que seu oponente controla; envie-o para o Cemitério. Você só pode usar cada efeito de "Catarata Zenet" uma vez por turno.
   ja: |-
     このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドの通常モンスター及び「セネト」儀式モンスターの数だけ、相手のメインモンスターゾーンを指定して発動できる。このターン中、指定したゾーンでそれぞれ１度だけ、発動したモンスターの効果は無効化される。②：自分フィールドの通常モンスターカードの攻撃力の合計が３０００より高い場合、墓地のこのカードを除外し、相手フィールドのモンスター１体を対象として発動できる。そのモンスターを墓地へ送る。
-  ko:
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 자신 필드의 일반 몬스터 및 "세네트" 의식 몬스터의 수만큼, 상대의 메인 몬스터 존을 지정하고 발동할 수 있다. 이 턴 중에, 지정한 존에서 각각 1번만, 발동한 몬스터의 효과는 무효화된다. ②: 자신 필드의 일반 몬스터 카드의 공격력의 합계가 3000 보다 높을 경우, 묘지의 이 카드를 제외하고, 상대 필드의 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 몬스터를 묘지로 보낸다.
   zh-TW:
   zh-CN: |-
     此卡名的①②效果1回合仅可各使用1次。①：依自己场上的通常怪兽及“塞尼特”仪式怪兽的数量，指定对手的主要怪兽区域可以发动。此回合中，在所指定的区域发动的怪兽效果各仅有1次将无效化。②：自己场上的通常怪兽卡的攻击力合计高于3000的情况下，将墓地的此卡除外，以对手场上的1只怪兽为对象可以发动。将该怪兽送至墓地。
@@ -78,6 +79,12 @@ sets:
     - Super Rare
   ja:
   - set_number: DBGV-JP010
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBGV-KR010
     set_name: 'Deck-Build Pack: Glorious Victors'
     rarities:
     - Common
