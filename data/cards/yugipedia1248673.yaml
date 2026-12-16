@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 嗨皮呐！派派派对！！
 text:
   en: |-
     1 "Piña" monster + 1+ Tokens
@@ -25,7 +25,9 @@ text:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    “皮呐”怪兽＋衍生物1只以上
+    此卡名的①②怪兽效果1回合仅可各使用1次。①：此卡融合召唤的情况下，以作为其融合素材的衍生物的数量为上限，以场上的卡为对象可以发动。将该卡放回手牌。②：对手发动以场上或墓地的卡为对象的效果以外的效果时，解放自己场上的1只衍生物可以发动。将该效果无效。然后，可将此卡放在自己的灵摆区域。
 card_type: Monster
 monster_type_line: Illusion / Fusion / Pendulum / Effect
 attribute: DARK
@@ -46,7 +48,10 @@ pendulum_effect:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    ①：根据场上的“嗨皮呐碎彩衍生物”的数量，此卡获得以下效果。
+    ●2只以上：自己的“皮呐”效果怪兽不会因战斗被破坏。
+    ●4只以上：1回合1次，在自己的主要阶段可以发动。将自己牌组・墓地・除外状态的1张“皮呐”卡加入手牌。
 materials: 1 "Piña" monster + 1 or more Tokens
 series:
 - Piña
@@ -59,6 +64,10 @@ sets:
     set_name: Pride and Soul
     rarities:
     - Rare
+  zh-CN:
+  - set_number: PASO-SC031
+    set_name: Pride and Soul
+    rarities:
 limit_regulation:
   tcg: Not yet released
   ocg: Not yet released

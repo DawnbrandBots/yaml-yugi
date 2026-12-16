@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 嗨皮呐！砰砰砰游行！！
 text:
   en: |-
     1 Tuner + 1+ non-Tuners
@@ -25,7 +25,9 @@ text:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    协调＋协调以外的怪兽1只以上
+    此卡名的①②怪兽效果1回合仅可各使用1次。①：此卡同步召唤的情况下，以自己场上的1张其他的“皮呐”卡为对象可以发动。从牌组将1张卡名与该卡不同的“皮呐”卡加入手牌。②：对手从额外牌组特殊召唤怪兽之际，解放自己场上的1只衍生物可以发动。将其无效，将该怪兽破坏。然后，可将此卡放在自己的灵摆区域。
 card_type: Monster
 monster_type_line: Illusion / Synchro / Pendulum / Effect
 attribute: DARK
@@ -46,7 +48,8 @@ pendulum_effect:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    ①：根据场上的“嗨皮呐碎彩衍生物”的数量，此卡获得以下效果。●3只以上：自己场上的“皮呐”效果怪兽不受对手发动的效果影响，除非是以自身为对象的效果。●5只以上：1回合1次，以场上的最多2张卡为对象可以发动。将该卡破坏。
 materials: 1 Tuner + 1 or more non-Tuner monsters
 series:
 - Piña
@@ -59,6 +62,10 @@ sets:
     set_name: Pride and Soul
     rarities:
     - Rare
+  zh-CN:
+  - set_number: PASO-SC039
+    set_name: Pride and Soul
+    rarities:
 limit_regulation:
   tcg: Not yet released
   ocg: Not yet released
