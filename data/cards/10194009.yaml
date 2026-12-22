@@ -1,5 +1,5 @@
-konami_id:
-password:
+konami_id: 24325
+password: 10194009
 name:
   en: Finger Game
   de:
@@ -21,7 +21,8 @@ text:
   fr:
   it:
   pt:
-  ja:
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：お互いはそれぞれ自身のデッキからカード２枚を選び、好きな順番でデッキの上に置く。その後、お互いはそれぞれ０・１・２・３・４のいずれかの数字を宣言する。さらにお互いにデッキの上からカードを２枚めくる。その４枚の中のモンスターの数と同じ数を宣言したプレイヤーは、自身がめくったカードの中から１枚を選んで手札に加える。もう１枚をデッキの一番下に戻す。それ以外のプレイヤーは、めくったカードを好きな順番でデッキの下に戻す。
   ko:
   zh-TW:
   zh-CN:
@@ -29,7 +30,7 @@ card_type: Spell
 property: Normal
 images:
 - index: 1
-  image: FingerGame-27PR-JP-OP.png
+  image: FingerGame-27PR-JP-NPR.png
 sets:
   ja:
   - set_number: 27PR-JP005
@@ -38,7 +39,7 @@ sets:
     - Normal Parallel Rare
 limit_regulation:
   tcg: Not yet released
-  ocg: Not yet released
+  ocg: Unlimited
 is_translation_unofficial:
   name:
     en: true

@@ -1,5 +1,5 @@
-konami_id:
-password:
+konami_id: 24323
+password: 17305295
 name:
   en: Craydeath the Four Dimensional Dragon
   de:
@@ -26,7 +26,9 @@ text:
   fr:
   it:
   pt:
-  ja:
+  ja: |-
+    チューナー＋チューナー以外のモンスター１体以上
+    ①：手札を以下の数だけ除外し、その効果を発動できる（このカード名の以下の効果はそれぞれ１ターンに１度しか使用できない）。●１枚：手札からレベル４以下のモンスター１体を特殊召喚する。●２枚：フィールドのレベル４以下のモンスター１体を除外する。●３枚：デッキから闇属性モンスター１体を墓地へ送る。●４枚：次の自分ドローフェイズの通常のドローは５枚になる。②：このターンの４回目の攻撃宣言時に発動できる。このカードの攻撃力は４０００になる。
   ko:
   zh-TW:
   zh-CN:
@@ -39,7 +41,7 @@ def: 2400
 materials: 1 Tuner + 1 or more non-Tuner monsters
 images:
 - index: 1
-  image: CraydeaththeFourDimensionalDragon-27PR-JP-OP.png
+  image: CraydeaththeFourDimensionalDragon-27PR-JP-NPR.png
 sets:
   ja:
   - set_number: 27PR-JP003
@@ -48,7 +50,7 @@ sets:
     - Normal Parallel Rare
 limit_regulation:
   tcg: Not yet released
-  ocg: Not yet released
+  ocg: Unlimited
 is_translation_unofficial:
   name:
     en: true
