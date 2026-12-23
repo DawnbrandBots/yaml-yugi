@@ -39,7 +39,7 @@ effect:
   ja: |-
     このカードの攻撃力は、［自分の墓地の魔法カードの数］×１００アップする。自分の墓地に魔法カードが５枚以上ある場合、さらに５００アップする。
   ko: |-
-    이 카드의 공격력은, [자신 묘지의 마법 카드의 수] × 100 올린다. 자신 묘지에 마법 카드가 5장 이상 있을 경우, 추가로 이 카드의 공격력은 500 올린다.
+    이 카드의 공격력은, [자신 묘지의 마법 카드의 수] × 100 올린다. 자신 묘지에 마법 카드가 5장 이상 있을 경우, 추가로 500 올린다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -81,6 +81,11 @@ sets:
     set_name: 'Structure Deck: Black Magic Ritual'
     rarities:
     - Common
+  - set_number: RD/CA01-KR007
+    set_name: Cross Art Collection
+    rarities:
+    - Super Parallel Rare
+    - Secret Rare
 is_translation_unofficial:
   name:
     en: true

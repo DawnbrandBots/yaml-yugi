@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 异解△圣战
 text:
   en: |-
     When this card is activated: Banish (face-down) 8 cards from the top of your Deck. During your Main Phase: You can activate this effect; your opponent declares 1 Attribute (LIGHT, DARK, EARTH, WATER, FIRE, or WIND), and if they do, you can shuffle any number of your face-down banished "Trirealm Rift" monsters with that Attribute into the Deck, then draw that many cards. If you do not shuffle any card, all monsters you currently control gain 500 ATK/DEF, except those with the declared Attribute. You can only use this effect of "Trirealm Rift Crusade" once per turn.
@@ -24,7 +24,8 @@ text:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    此卡名的②效果1回合仅可使用1次。①：作为此卡发动时的效果处理，从自己牌组上面将8张卡以里侧除外。②：在自己的主要阶段可以发动。对手宣言1个属性（光・暗・地・水・炎・风）。自己可将该属性的、自己除外状态（里侧）的任意数量的“异解△”怪兽放回牌组。该情况下，自己进而依所放回的数量抽牌。不放回的情况下，除被宣言的属性以外的、自己场上所有怪兽的攻击力・守备力上升500。
 card_type: Spell
 property: Continuous
 series:
@@ -35,6 +36,10 @@ images:
 sets:
   ja:
   - set_number: PASO-JP065
+    set_name: Pride and Soul
+    rarities:
+  zh-CN:
+  - set_number: PASO-SC065
     set_name: Pride and Soul
     rarities:
 limit_regulation:

@@ -8,7 +8,7 @@ name:
   pt:
   ja: <ruby>死<rt>し</rt></ruby>の<ruby>罪<rt>ざい</rt></ruby><ruby>宝<rt>ほう</rt></ruby>－ルシエラ
   ja_romaji:
-  ko:
+  ko: 죽음의 죄보－루시엘라
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ requirement:
   pt:
   ja: |-
     なし
-  ko:
+  ko: |-
+    없음
   zh-TW:
   zh-CN:
 effect:
@@ -35,7 +36,8 @@ effect:
   pt:
   ja: |-
     自分フィールドの表側表示モンスター（レベル７以上／魔法使い族）１体を選ぶ。そのモンスターは次の相手ターン終了時まで相手の効果では破壊されない。さらに、相手フィールドの表側表示モンスター（攻撃力１００以上）を３体まで選ぶ事ができる。選んだ相手モンスターは表側表示でいる限り、攻撃力が［選んだ自分のモンスターの攻撃力］だけダウンする。この効果で攻撃力が０になったモンスターは破壊される。
-  ko:
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(레벨 7 이상 / 마법사족) 1장을 고른다. 그 몬스터는 다음 상대 턴 종료시까지 상대의 효과로는 파괴되지 않는다. 추가로, 상대 필드의 앞면 표시 몬스터(공격력 100 이상)를 3장까지 고를 수 있다. 고른 상대 몬스터는 앞면 표시인 한, 공격력을 [고른 자신 몬스터의 공격력]만큼 내린다. 이 효과로 공격력이 0 이 된 몬스터는 파괴된다.
   zh-TW:
   zh-CN:
 card_type: Spell
@@ -47,6 +49,12 @@ images:
 sets:
   ja:
   - set_number: RD/CA01-JP049
+    set_name: Cross Art Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/CA01-KR049
     set_name: Cross Art Collection
     rarities:
     - Ultra Rare

@@ -8,7 +8,7 @@ name:
   pt:
   ja: ディメンション・リレッタ
   ja_romaji: Dimenshon Riretta
-  ko:
+  ko: 디멘션 릴레타
   ko_rr:
   zh-TW:
   zh-CN:
@@ -22,7 +22,8 @@ summoning_condition:
   pt:
   ja: |-
     このカード以外の手札１枚を墓地へ送り、このカードは手札から自分フィールドに表側守備表示で特殊召喚できる。
-  ko:
+  ko: |-
+    이 카드 이외의 패 1장을 묘지로 보내고, 이 카드는 패에서 자신 필드에 앞면 수비 표시로 특수 소환할 수 있다.
   zh-TW:
   zh-CN:
 requirement:
@@ -35,7 +36,8 @@ requirement:
   pt:
   ja: |-
     デッキの一番上のカードを墓地へ送って発動できる。
-  ko:
+  ko: |-
+    덱 맨 위의 카드를 묘지로 보내고 발동할 수 있다.
   zh-TW:
   zh-CN:
 effect:
@@ -48,7 +50,8 @@ effect:
   pt:
   ja: |-
     自分または相手フィールドの表側表示モンスター１体を選んで表示形式を変更する。自分の墓地のモンスターの種族が３種類以上の場合、さらにこのターン、このカードの攻撃は貫通する。
-  ko:
+  ko: |-
+    자신 또는 상대 필드의 앞면 표시 몬스터 1장을 고르고 표시 형식을 변경한다. 자신 묘지의 몬스터의 종족이 3종류 이상일 경우, 추가로 이 턴에, 이 카드의 공격은 관통한다.
   zh-TW:
   zh-CN:
 card_type: Monster
@@ -65,6 +68,12 @@ images:
 sets:
   ja:
   - set_number: RD/CA01-JP024
+    set_name: Cross Art Collection
+    rarities:
+    - Ultra Parallel Rare
+    - Secret Parallel Rare
+  ko:
+  - set_number: RD/CA01-KR024
     set_name: Cross Art Collection
     rarities:
     - Ultra Parallel Rare
