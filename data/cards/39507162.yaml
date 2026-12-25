@@ -32,7 +32,7 @@ text:
     ①: 자신의 패가 1장 이하일 경우, 이 카드의 공격력은 400 올린다. ②: 자신 필드에 이 카드 이외의 몬스터가 존재하지 않을 경우, 이 카드가 전투로 파괴한 리버스 몬스터의 효과는 무효화된다.
   zh-TW:
   zh-CN: |-
-    ①：自己手卡是1张以下的场合，这张卡的攻击力上升400。②：自己场上没有这张卡以外的怪兽存在的场合，这张卡战斗破坏的反转怪兽的效果无效化。
+    ①：只要自己手牌为1张以下，此卡的攻击力上升400。 ②：自己场上不存在其他怪兽，且此卡战斗破坏反转怪兽的情况下，该被破坏的怪兽只要存在于场上・墓地则效果无效化。
 card_type: Monster
 monster_type_line: Warrior / Effect
 attribute: LIGHT
@@ -351,6 +351,12 @@ sets:
     set_name: 'Structure Deck: Seto Kaiba'
     rarities:
     - Common
+  zh-CN:
+  - set_number: ''
+    set_name: Original Artwork Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited

@@ -32,7 +32,7 @@ text:
     ①: 주사위를 던지는 효과를 가지는 카드가 자신 필드에 존재할 경우, 자신 필드의 몬스터 1장을 릴리스하고 발동할 수 있다. 주사위를 던지는 몬스터 효과를 가지는 몬스터 1장을 패 / 덱에서 특수 소환한다.
   zh-TW:
   zh-CN: |-
-    ①：自己场上有拥有掷骰子效果的卡存在的场合，可以将自己场上的1只怪兽解放发动。从手牌或卡组特殊召唤1只拥有掷骰子效果的怪兽。
+    ①：自己场上存在拥有掷骰子效果的卡的情况下，解放自己场上的1只怪兽可以发动。从手牌・牌组将1只拥有掷骰子的怪兽效果的怪兽特殊召唤。
 card_type: Spell
 property: Normal
 images:
@@ -85,6 +85,12 @@ sets:
     rarities:
     - Common
     - Normal Parallel Rare
+  zh-CN:
+  - set_number: YAC1-SC048
+    set_name: Original Artwork Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited

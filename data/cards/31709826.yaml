@@ -12,7 +12,7 @@ name:
   ko: 리바이벌 슬라임
   ko_rr:
   zh-TW: 復活軟泥
-  zh-CN: 复活软泥
+  zh-CN: 再生史莱姆
 text:
   en: |-
     When this card is destroyed by battle and sent to the GY: You can pay 1000 LP; Special Summon it in Defense Position during your next Standby Phase.
@@ -32,7 +32,7 @@ text:
     이 카드가 전투에 의해서 묘지로 보내졌을 때 1000 라이프 포인트를 지불하는 것으로, 다음 자신의 스텐바이 페이즈에 자신의 필드 위에 앞면 수비 표시로 특수 소환할 수 있다.
   zh-TW:
   zh-CN: |-
-    这张卡被战斗破坏送去墓地时可以通过支付1000基本分，在下次的自己的准备阶段在自己场上表侧守备表示特殊召唤。
+    ①：此卡因战斗被破坏并被送至墓地时，支付1000LP可以发动。在下个自己的准备阶段从墓地将此卡以守备表示特殊召唤。
 card_type: Monster
 monster_type_line: Aqua / Effect
 attribute: WATER
@@ -230,6 +230,12 @@ sets:
     set_name: Beginner's Edition 1
     rarities:
     - Common
+  zh-CN:
+  - set_number: ''
+    set_name: Original Artwork Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited

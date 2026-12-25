@@ -12,7 +12,7 @@ name:
   ko: 매직 익스팬드
   ko_rr:
   zh-TW: 黑魔導強化
-  zh-CN: 黑魔导强化
+  zh-CN: 黑魔法强化
 text:
   en: |-
     Apply these effects in sequence, based on the number of "Dark Magician" and/or "Dark Magician Girl" on the field and in the GYs.
@@ -53,10 +53,7 @@ text:
     ●3장 이상: 자신 필드의 마법사족 / 어둠 속성 몬스터는 턴 종료시까지 상대의 효과를 받지 않는다.
   zh-TW:
   zh-CN: |-
-    ①：双方的场上·墓地的「黑魔术师」「黑魔术少女」数量的以下效果适用。
-    ●1只以上：选场上1只魔法师族·暗属性怪兽，那个攻击力直到回合结束时上升1000。
-    ●2只以上：这个回合，对方不能对应自己的魔法·陷阱卡的效果的发动把魔法·陷阱·怪兽的效果发动，自己场上的魔法·陷阱卡不会被对方的效果破坏。
-    ●3只以上：自己场上的魔法师族·暗属性怪兽直到回合结束时不受对方的效果影响。
+    ①：根据双方场上・墓地的“黑魔导”、“黑魔导女孩”的数量适用以下效果。 ●1只以上：场上的1只魔法师族・暗属性怪兽的攻击力直至回合结束时为止上升1000。 ●2只以上：此回合，应对自己的魔法・陷阱卡的效果的发动，对手不可发动魔法・陷阱・怪兽的效果，自己场上的魔法・陷阱卡不会因对手的效果被破坏。 ●3只以上：自己场上的魔法师族・暗属性怪兽直至回合结束时为止不受对手的效果影响。
 card_type: Spell
 property: Quick-Play
 images:
@@ -155,6 +152,12 @@ sets:
     set_name: The Dark Illusion
     rarities:
     - Common
+  zh-CN:
+  - set_number: YAC1-SC054
+    set_name: Original Artwork Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited
