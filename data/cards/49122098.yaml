@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 魔法卡“敌人控制器”
 text:
   en: |-
     Pay 1000 LP, then target 1 face-up monster your opponent controls; apply 1 of these effects.
@@ -31,7 +31,12 @@ text:
     ②：自分メインフェイズに墓地のこのカードを除外して発動できる。デッキから「マジックカード「エネミーコントローラー」」１枚を手札に加える。
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    此卡名的①②效果1回合1次，仅可使用其中1个。
+    ①：支付1000LP，以对手场上的1只表侧表示怪兽为对象可以发动。从以下效果中挑选1个适用。
+    ●将对象怪兽破坏。
+    ●进行1只怪兽的上级召唤。在此之际，必须解放对象的对手怪兽来作为自己场上的1只怪兽的代替。
+    ②：在自己的主要阶段将墓地的此卡除外可以发动。从牌组将1张“魔法卡“敌人控制器””加入手牌。
 card_type: Spell
 property: Quick-Play
 series:
@@ -42,6 +47,13 @@ images:
 sets:
   ja:
   - set_number: YAC1-JP024
+    set_name: Original Artwork Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: YAC1-SC024
     set_name: Original Artwork Collection
     rarities:
     - Ultra Rare

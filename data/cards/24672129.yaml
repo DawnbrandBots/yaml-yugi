@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 芬芳香水战术
 text:
   en: |-
     Once per turn: You can declare 1 card name; reveal the top card of your Deck, and if it is the declared card, you can apply this effect based on its card type. If it is not, destroy this card.
@@ -31,7 +31,11 @@ text:
     ②：このカードが効果で破壊された場合に発動できる。自分のデッキ・墓地から「ハーピィ」モンスター１体を特殊召喚する。
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    ①：1回合1次，宣言1个卡名可以发动。将自己牌组最上面的卡给双方确认，是宣言的卡的情况下，可根据其种类适用以下效果。不是的情况下，将此卡破坏。
+    ●怪兽：将该怪兽特殊召唤。
+    ●魔法・陷阱：将该卡放置在自己场上。
+    ②：此卡因效果被破坏的情况下可以发动。从自己牌组・墓地将1只“神鹰”怪兽特殊召唤。
 card_type: Trap
 property: Continuous
 series:
@@ -42,6 +46,13 @@ images:
 sets:
   ja:
   - set_number: YAC1-JP017
+    set_name: Original Artwork Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: YAC1-SC017
     set_name: Original Artwork Collection
     rarities:
     - Ultra Rare

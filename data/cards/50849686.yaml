@@ -12,7 +12,7 @@ name:
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 闪光的封杀剑
 text:
   en: |-
     Banish (face-up) 1 random card from your opponent's hand (until the Standby Phase of the next turn), then if this card was Set before activation and it banished a monster, you can apply this effect based on its Level.
@@ -30,7 +30,10 @@ text:
     ●レベル５以上：自分は種族・属性・レベルの内１つ以上がそのモンスターと同じ、レベル５以上のモンスター１体をデッキから手札に加える。
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。 ①：随机挑选对手的1张手牌，直至下个回合的准备阶段为止以表侧除外。发动放置的此卡，以其效果将怪兽除外的情况下，进而可根据其等级适用以下效果。
+    ●等级4以下：对手从自身手牌・牌组・墓地将其同名怪兽全部除外。
+    ●等级5以上：自己从牌组将1只种族・属性・等级中有1项以上与该怪兽相同的、等级5以上的怪兽加入手牌。
 card_type: Spell
 property: Quick-Play
 images:
@@ -39,6 +42,13 @@ images:
 sets:
   ja:
   - set_number: YAC1-JP021
+    set_name: Original Artwork Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: YAC1-SC021
     set_name: Original Artwork Collection
     rarities:
     - Ultra Rare
