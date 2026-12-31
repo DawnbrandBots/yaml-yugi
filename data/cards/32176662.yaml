@@ -12,7 +12,7 @@ name:
   ko: 플립 프로즌
   ko_rr: Peullip Peurojeun
   zh-TW: 觸發冰晶
-  zh-CN: 触发冰晶
+  zh-CN: 翻转冻结
 text:
   en: |-
     If this card is sent to the GY: Change all Attack Position monsters your opponent controls to Defense Position.
@@ -32,7 +32,7 @@ text:
     ①: 이 카드가 묘지로 보내졌을 경우에 발동할 수 있다. 상대 필드의 공격 표시 몬스터를 전부 수비 표시로 한다.
   zh-TW:
   zh-CN: |-
-    ①：这张卡被送去墓地的场合才能发动。对方场上的攻击表示怪兽全部变成守备表示。
+    ①：此卡被送至墓地的情况下可以发动。将对手场上的攻击表示怪兽全部改成守备表示。
 card_type: Monster
 monster_type_line: Cyberse / Effect
 attribute: WATER
@@ -109,6 +109,11 @@ sets:
     set_name: Starter Deck 2019
     rarities:
     - Common
+  zh-CN:
+  - set_number: 27UP-SC114
+    set_name: Ultimate Tournament Pack Vol.1
+    rarities:
+    - Normal Parallel Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited

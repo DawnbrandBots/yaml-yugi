@@ -32,7 +32,7 @@ text:
     ①: 자신의 패가 0장인 상태에서, 이 카드를 드로우했을 때, 이 카드를 상대에게 보여주고 발동할 수 있다. 이 카드를 특수 소환한다. ②: 이 카드를 특수 소환했을 때에 발동할 수 있다(이 효과는 자신의 패가 0장일 경우에 발동과 처리를 할 수 있다). 덱에서 "인페르니티" 카드 1장을 패에 넣는다.
   zh-TW:
   zh-CN: |-
-    ①：手牌为0张的情况下抽到此卡时，将此卡出示给对手可以发动。从手牌将此卡特殊召唤。②：此卡特殊召唤成功时可以发动。从牌组将1张“无限狱”卡加入手牌。此效果在自己的手牌为0张的情况下才能发动和处理。
+    ①：自己的手牌为0张的状态下抽到此卡时，将此卡出示给对手可以发动。将此卡特殊召唤。②：此卡特殊召唤时可以发动（此效果在自己的手牌为0张的情况下才能发动和处理）。从牌组将1张“无限狱”卡加入手牌。
 card_type: Monster
 monster_type_line: Fiend / Effect
 attribute: DARK
@@ -204,6 +204,10 @@ sets:
     - Super Rare
     - Secret Rare
     - Collector's Rare
+  - set_number: 27UP-SC102
+    set_name: Ultimate Tournament Pack Vol.1
+    rarities:
+    - Ultimate Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited

@@ -41,7 +41,7 @@ text:
   zh-TW:
   zh-CN: |-
     效果怪兽2只以上
-    自己不可将怪兽出到此卡的连接端。①：此卡连接端的怪兽不可攻击，该怪兽发动的效果无效化。②：此卡的攻击力上升此卡连接端的怪兽的原本攻击力的数值。③：此卡连接端不存在怪兽的情况下，此卡不会因战斗及怪兽的效果被破坏。
+    自己不可将怪兽出到此卡的连接端。①：此卡连接端的怪兽不可攻击，该怪兽发动的效果无效化。②：此卡的攻击力上升相当于此卡连接端的怪兽的原本攻击力的数值。③：此卡连接端不存在怪兽的情况下，此卡不会因战斗及怪兽的效果被破坏。
 card_type: Monster
 monster_type_line: Reptile / Link / Effect
 attribute: DARK
@@ -163,6 +163,10 @@ sets:
     rarities:
     - Ultimate Rare
     - Prismatic Secret Rare
+  - set_number: 27OW-SC110
+    set_name: OTS Winner's Pack Vol.1
+    rarities:
+    - Ultra Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited

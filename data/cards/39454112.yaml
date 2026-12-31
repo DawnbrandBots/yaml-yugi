@@ -12,7 +12,7 @@ name:
   ko: 엉터리
   ko_rr:
   zh-TW: 胡出亂數
-  zh-CN: 荒谬
+  zh-CN: 胡骰乱掷
 text:
   en: |-
     Each time a player rolls a die (or dice), you can choose 1 die result, and apply the appropriate effect, based on the result.
@@ -48,9 +48,9 @@ text:
     ●2, 4, 6이 나온 경우 : 1로 취급한다.
   zh-TW:
   zh-CN: |-
-    ①：只要这张卡在魔法与陷阱区域存在，自己或者对方掷骰子的场合，可以把那之内1个数目作为以下数目适用。
-    ●1·3·5出现的场合：当作6使用。
-    ●2·4·6出现的场合：当作1使用。
+    ①：只要此卡存在于魔法与陷阱区域，自己或对手掷骰子的情况下，其中的1个数字可作为以下的数字适用。
+    ●掷出1・3・5的情况下：视为6。
+    ●掷出2・4・6的情况下：视为1。
 card_type: Trap
 property: Continuous
 images:
@@ -97,6 +97,11 @@ sets:
     set_name: Duelist Alliance
     rarities:
     - Normal Rare
+  zh-CN:
+  - set_number: 27UP-SC120
+    set_name: Ultimate Tournament Pack Vol.1
+    rarities:
+    - Normal Parallel Rare
 limit_regulation:
   tcg: Unlimited
   ocg: Unlimited
