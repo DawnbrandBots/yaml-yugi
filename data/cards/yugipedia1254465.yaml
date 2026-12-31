@@ -7,12 +7,12 @@ name:
   fr:
   it:
   pt:
-  ja: ねりきりくん～冬の味覚“椿”～
-  ja_romaji:
+  ja: ねりきりくん～<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>味覚<rt>すがた</rt></ruby>“<ruby>椿<rt>つばき</rt></ruby>”～
+  ja_romaji: Nerikiri-kun ~Fuyu no Sugata "Tsubaki"~
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 练切君～冬之味觉“椿”～
 text:
   en: |-
     FLIP: You can destroy all Defense Position monsters your opponent controls.
@@ -25,7 +25,8 @@ text:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    此卡名的③效果1回合仅可使用1次。①：此卡反转的情况下可以发动。将对手场上的守备表示怪兽全部破坏。②：只要此卡存在于怪兽区域，可攻击的对手怪兽必须攻击，自己的反转怪兽1回合各仅1次不会因战斗被破坏。③：此卡被送至墓地的情况下可以发动。解放自己手牌・场上的1只反转怪兽，将此卡以表侧攻击表示或里侧守备表示特殊召唤。
 card_type: Monster
 monster_type_line: Plant / Flip / Effect
 attribute: WIND
@@ -38,6 +39,10 @@ images:
 sets:
   ja:
   - set_number: PASO-JP025
+    set_name: Pride and Soul
+    rarities:
+  zh-CN:
+  - set_number: PASO-SC025
     set_name: Pride and Soul
     rarities:
 limit_regulation:
