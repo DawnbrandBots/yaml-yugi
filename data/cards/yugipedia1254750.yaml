@@ -7,15 +7,15 @@ name:
   fr:
   it:
   pt:
-  ja: 一二三祝詞
-  ja_romaji:
+  ja: <ruby>一二三<rt>ひふみ</rt></ruby><ruby>祝詞<rt>のりと</rt></ruby>
+  ja_romaji: Hifumi Norito
   ko:
   ko_rr:
   zh-TW:
-  zh-CN:
+  zh-CN: 一二三祝词
 text:
   en: |-
-    The first time this card would be destroyed by card effect each turn, it is not destroyed. Once per turn, at the start of the Main Phase 1 or 2: The turn player can declare 1 card name; they roll a six-sided die 3 times and apply this effect based of the results.
+    The first time this card would be destroyed by card effect each turn, it is not destroyed. Once per turn, at the start of the Main Phase 1 or 2: The turn player can declare 1 card name; they roll a six-sided die 3 times and apply this effect based on the results.
     ● 1, 2, & 3: Their LP are halved.
     ● 4, 5, & 6: Their LP are doubled.
     ● All the same: They draw 3 cards, or if the results were all 1, they draw 5 cards instead.
@@ -29,7 +29,13 @@ text:
   ja:
   ko:
   zh-TW:
-  zh-CN:
+  zh-CN: |-
+    ①：场上的此卡1回合仅1次不会因效果被破坏。②：双方玩家1回合1次，在自身的主要阶段1・2开始时，宣言1个卡名可以发动。掷3次骰子，根据掷出的数字组合适用以下效果。
+    ●1・2・3：自己的LP变为一半。
+    ●4・5・6：自己的LP变为两倍。
+    ●全部相同：自己抽3张。全部为1的情况下，作为代替自己抽5张。
+    ●2个相同：从牌组将1张所宣言的卡加入手牌。
+    ●上述以外的组合：直接变为此回合的结束阶段。
 card_type: Spell
 property: Field
 images:
@@ -38,6 +44,10 @@ images:
 sets:
   ja:
   - set_number: PASO-JP070
+    set_name: Pride and Soul
+    rarities:
+  zh-CN:
+  - set_number: PASO-SC070
     set_name: Pride and Soul
     rarities:
 limit_regulation:
